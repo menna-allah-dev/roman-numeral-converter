@@ -3,11 +3,14 @@ body{
   color:white;
   font-family:Arial;
   display:flex;
+  flex-direction:column;
   justify-content:center;
   align-items:center;
 }
 h1{
   font-weight:normal;
+  max-width:100%;
+  text-align:center;
 }
 .input{
   display:flex;
@@ -20,6 +23,8 @@ margin-bottom:20px;
 }
 #output{
   text-align:center;
+  box-sizing:border-box;
+  max-width:100%;
 background-color:black; 
 padding:20px 0 20px;
 font-size: 24px; 
