@@ -1,0 +1,43 @@
+body{
+  background-color:purple;
+  color:white;
+  font-family:Arial;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+h1{
+  font-weight:normal;
+}
+.input{
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+background-color:black;           border: 4px groove;
+padding:20px 0 20px;
+margin-bottom:20px;
+}
+#output{
+  text-align:center;
+background-color:black; 
+padding:20px 0 20px;
+font-size: 24px; 
+border: 1px solid #ccc;
+margin-top: 10px; 
+display:none;
+}
+label{
+  margin-bottom:10px;
+}
+#number{
+  margin-bottom:15px;
+  min-width:80%;
+  padding:10px;
+}
+#convert-btn{
+  min-width:80%;
+  padding:10px;
+  background-color:purple;
+  border:none;
+}
