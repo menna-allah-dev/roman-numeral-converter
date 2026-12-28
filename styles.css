@@ -46,3 +46,9 @@ label{
   background-color:purple;
   border:none;
 }
+.input label{
+    color:white;
+}
+#output{
+    color:white;
+}
