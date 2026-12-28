@@ -54,3 +54,6 @@ label{
 #output{
     color:white;
 }
+#convert-btn{
+    min-width:calc(80% + 24px);
+}
