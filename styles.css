@@ -64,3 +64,7 @@ body{
 body{
     margin:0;
 }
+body{
+    padding-left:8px;
+    padding-right:8px;
+}
