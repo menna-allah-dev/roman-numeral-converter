@@ -24,7 +24,7 @@ margin-bottom:20px;
 #output{
   text-align:center;
   box-sizing:border-box;
-  max-width:100%;
+  max-width:min(100%,20em);
 background-color:black; 
 padding:20px 0 20px;
 font-size: 24px; 
