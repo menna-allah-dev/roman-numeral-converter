@@ -57,3 +57,7 @@ label{
 #convert-btn{
     min-width:calc(80% + 24px);
 }
+body{
+    min-height:100vh;
+    min-height:100dvh;
+}
