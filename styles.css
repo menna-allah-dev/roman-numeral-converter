@@ -17,18 +17,20 @@ h1{
   flex-direction:column;
   justify-content:center;
   align-items:center;
-background-color:black;           border: 4px groove;
+  width:100vw;
+background-color:black;           border: none;
 padding:20px 0 20px;
 margin-bottom:20px;
 }
 #output{
   text-align:center;
   box-sizing:border-box;
-  max-width:min(100%,20em);
+  max-width:100vw;
+  width:100vw;
 background-color:black; 
 padding:20px 0 20px;
 font-size: 24px; 
-border: 1px solid #ccc;
+border: none;
 margin-top: 10px; 
 display:none;
 }
